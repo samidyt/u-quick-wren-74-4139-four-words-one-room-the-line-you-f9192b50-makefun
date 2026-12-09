@@ -1,3 +1,7 @@
+[![Competition](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
+[![Rank](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/samidyt/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50-makefun/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
+[![Reward](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/samidyt/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50-makefun/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
+
 # Four Words, One Room: The Line You Said Out Loud
 
 make.fun bounty entry for
